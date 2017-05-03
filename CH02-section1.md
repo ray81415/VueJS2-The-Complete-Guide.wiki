@@ -8,3 +8,16 @@
 - v-bind用在綁定html attribute，因為{{}}不能用在html attribute
 - v-once只render element一次，也就是說不會有雙向綁定的效果
 - v-html可以輸出raw html，而不是plain text。使用{{}}輸出的data都是plain text，因為可以避免XSS攻擊。(plain text代表單純由字元組成的data)
+
+***
+## Interpretive
+vue instance其實只是將綁定的html element(el那句)變成template，然後透過method及data去操作template，最後展現出給user看的網頁。  
+Directive則是用來操作DOM的一種方式。
+```javascript
+new Vue({
+    el: '[element id]',
+    data: {...},
+    methods: {...}
+});
+```
+
