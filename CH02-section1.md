@@ -7,4 +7,4 @@
   - 解析上面的範例<div prefix-directive_ID: [argument].[modifier]="[expression] [ | (filter)]...[expression]"></div>
 - v-bind用在綁定html attribute，因為{{}}不能用在html attribute
 - v-once只render element一次，也就是說不會有雙向綁定的效果
-- v-html可以輸出raw html，而不是plain text。使用{{}}輸出的data都是plain text，因為可以避免XSS攻擊。
+- v-html可以輸出raw html，而不是plain text。使用{{}}輸出的data都是plain text，因為可以避免XSS攻擊。(plain text代表單純由字元組成的data)
