@@ -8,3 +8,15 @@
 - 通常watch會被用在某vue data改變時，要執行非同步操作的情境。
 - v-on:可以縮寫成@
 - v-bind:可以縮寫成:
+
+***
+## Reflective
+發現method在render和re-render時都會執行，這點是以前沒發現，而且它是區別method和computed的關鍵之一~XDDD還有搞懂watch的重點在data property改變後執行的動作，而不是建立data property，這是和computed之間最大的區別 哈哈
+
+***
+## Interpretive
+- 如果要watch一串data property，可以先用computed包裝起來，再使用watch監控該computed property
+
+***
+## Decision
+了解method、computed、watch之間的不同點，切記computed是data property的一種，watch不是data property，它只是用來監控data property是否改變，一旦改變就執行某些動作。
