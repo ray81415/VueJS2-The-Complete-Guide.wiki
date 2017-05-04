@@ -4,4 +4,5 @@
   - CH01 just a Hello World!
 - CH02-Using VueJS to Interact with the DOM
   - [CH02-section1](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH02-section1)
+  - [CH02-section2](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH02-section2)
 
