@@ -17,8 +17,8 @@
 
 ***
 ## Interpretive
-vue instance其實只是將綁定的html element(el那句)變成template，然後透過method及data去操作template，最後展現出給user看的網頁。  
-Directive則是用來操作DOM的一種方式。
+- vue instance其實只是將綁定的html element(el那句)變成template，然後透過method及data去操作template，最後展現出給user看的網頁。
+- Directive是用來操作DOM的一種方式。
 ```javascript
 new Vue({
     el: '[element id]',
