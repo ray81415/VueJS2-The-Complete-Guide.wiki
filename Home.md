@@ -8,4 +8,5 @@
   - [CH02-section3 & section4](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH02-section3-&-section4)
   - [CH02-section5](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH02-section5)
 - CH03-Using Conditionals and Rendering Lists
+  - [CH03-section1 & section2](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH03-section1-&-section2)
 
