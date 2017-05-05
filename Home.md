@@ -9,4 +9,6 @@
   - [CH02-section5](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH02-section5)
 - CH03-Using Conditionals and Rendering Lists
   - [CH03-section1 & section2](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH03-section1-&-section2)
+- Project
+  - [Project1-The Monster Slayer](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/Project1-The-Monster-Slayer)
 
