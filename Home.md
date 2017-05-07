@@ -11,7 +11,7 @@
   - [CH03-section1 & section2](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH03-section1-&-section2)
 - CH04-Understanding the VueJS Instance
   - [CH04-section1 & section2](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH04-section1-&-section2)
-- CH05-An Introduction to Components
+- [CH05-An Introduction to Components](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH05-section1-&-section2)
 - Project
   - [Project1-The Monster Slayer](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/Project1-The-Monster-Slayer)
 
