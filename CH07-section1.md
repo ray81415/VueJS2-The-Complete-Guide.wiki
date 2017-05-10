@@ -12,7 +12,7 @@
 我認為這個chapter就功能性來說沒什麼特別難理解的部份，但是與其他章節結合之後，可能會產生不知道使用時機的問題。舉例來說，我可以利用slot將data在parent顯示，也可以用props將data傳入child。如果我要在child component顯示資料，要選擇誰來用呢?我覺得可能要看對data後續處理的程度而定，若data需要經過比較多的處理，我會用props，因為parent有parent的工作，child有child的工作，沒有必要為了方便就將data留在parent處理。
 
 ***
-##Interpretive
+## Interpretive
 - 我覺得slot和dynamic component特別適合用在重複外觀或相似外觀，但是內容會依據使用者不同而替換的頁面，因為child component可以定義外觀，content則從parent置入。
 
 ***
