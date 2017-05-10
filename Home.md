@@ -13,6 +13,9 @@
   - [CH04-section1 & section2](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH04-section1-&-section2)
 - CH05-An Introduction to Components
   - [CH05-section1 & section2 & section3](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH05-section1-&-section2-&-section3)
+- CH06-Communicating between Components
+  - [CH06-section1](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH06-section1)
+
 - Project
   - [Project1-The Monster Slayer](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/Project1-The-Monster-Slayer)
 
