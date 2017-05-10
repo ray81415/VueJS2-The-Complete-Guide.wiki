@@ -1,0 +1,24 @@
+## Objectve
+- vue的parent component傳遞資料給child component的方式是，透過在child component設定props來接收parent傳遞下來的資料
+- chlid component可以像使用自身data一樣的使用props，例如在methods修改data
+- 如要在child component修改parent component的data，需要在child component的method emit event到parent component觸發event才能修該parent的data
+- 要從child改變parent的資料，可以在parent將改變data的method設計好，然後將該method當成data傳入child的props，接著在child呼叫該function改變parent的data。
+- 如要在parent component下讓child component的監聽事件掛上parent的method，需要加入native modifier到event上
+- parent component和child component之間是單向資料流，只能由parent將data傳給child。唯一能從child改變parent的data的方法就是使用custom event或callback method。
+- 如果要進行child和child之間的data change可以使用eventBus。eventBus的概念是創造一個vue instance將data及methods集中管理，在有需要改變data時就呼叫eventBus裡面的methods來進行改變。值得注意的是，child之間的data change可能不會改變到parent data。
+- parent component傳遞data給child component時，若傳遞的data是object，其object在child改變時，parent也會跟著變更，因為object是reference型式儲存的data
+***
+## Reflective
+這一chapter的痛點主要在custom event，以及event bus的理解。
+
+Custom event會使人困惑的點在於event要在哪裡被監聽，但仔細看說明文件和使用過後，就可了解custom event只能使用在current vue instance。只要抓住這點，就不會把custom event listener放錯位置啦XD
+
+Event Bus是將custom event全部集中到一個vue instance裡面管理，並在要監聽該event的component的created階段將custom event用$on掛到component上面。這邊痛點在於使用$on掛listener時，會有this的問題，所以要用arrow function，只要這部份搞懂就一切安好XD
+
+***
+## Interpretive
+這一章節的內容主要就圍繞在parent to child，child to parent，child to child components之間的的通訊。說來簡單，他們之間通訊的精髓卻要透過實作，才能徹底理解。另外，如果要處理的data變多後，會造成data管理的上變得困難，連method的撰寫都需要經過詳細的思考。
+
+***
+## Decision
+結論，這個chapter主講parent到child，child到parent，child到child components之間的資料通訊方式。
