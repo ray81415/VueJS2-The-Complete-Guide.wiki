@@ -13,7 +13,8 @@
 
 ***
 ## Interpretive
-- 我覺得slot和dynamic component特別適合用在重複外觀或相似外觀，但是內容會依據使用者不同而替換的頁面，因為child component可以定義外觀，content則從parent置入。
+- 我覺得slot特別適合用在重複外觀，但是內容會依據使用者不同而替換的頁面，因為child component可以定義外觀，content則從parent置入。
+- dynamic component適合用在頻繁切換component到相同頁面的情境
 
 ***
 ## Decision
