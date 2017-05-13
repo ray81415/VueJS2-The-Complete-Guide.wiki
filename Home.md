@@ -17,6 +17,8 @@
   - [CH06-section1](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH06-section1)
 - CH07-Advanced Component Usage
   - [CH07-section1](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH07-section1)
+- CH08-Handling User Input with Forms
+  - [CH08-section1](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH08-section1)
 - Project
   - [Project1-The Monster Slayer](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/Project1-The-Monster-Slayer)
   - [Project2-Wonderful Quotes](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/Project2-Wonderful-Quotes)
