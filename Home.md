@@ -21,6 +21,8 @@
   - [CH08-section1](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH08-section1)
 - CH09-Using and Creating Directives
   - [CH09-section1](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH09-section1)
+- CH10-Improving your App with Filters and Mixins
+  - [CH10-section1](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH10-section1)
 - Project
   - [Project1-The Monster Slayer](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/Project1-The-Monster-Slayer)
   - [Project2-Wonderful Quotes](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/Project2-Wonderful-Quotes)
