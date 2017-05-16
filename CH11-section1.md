@@ -36,3 +36,18 @@
 - transition-group包裹的list都要加入key值，簡言之，transition tag裡面有多個element時，都要加入key
 - transition-group在做animation或transition時，會改變css position，但是在改變position的過程中不會有transition產生。因此，要加入v-move(move-class)，讓其在position改變的過程中有transition
 - v-move(move-class)相當於多了一個transition class
+
+***
+## Reflective
+我覺得如果不是專做動畫的人，在使用vue transition時只要把握，transtion tag要用哪個
+  - type
+  - mode
+  - 是否appear
+  - transition tag裡面是單一element，還是多個element
+  - transition tag+transition-group tag的九種class
+  - 八種JS hooks
+就可以完成大部分的事情了!
+
+***
+## Decision
+Vue transition effects包含css transition和animation，vue transition只是讓css transition和animation做起來更順暢。
