@@ -39,6 +39,12 @@
 
 ***
 ## Reflective
+學習transition最大的痛點在，我CSS transition和animation實在是太不熟悉了，導致我在學習這個章節時一直跑回去看CSS transition和animation的運作原理，直到對transition和animation有基本觀念後才比較能理解這個章節在做的事情!
+
+最開心的部份莫過於，了解基本網頁動畫如何產生，知道有animate css這個第三方CSS可以拿來套用、修改，對做網站幫助很大^^
+
+***
+## Interpretive
 我覺得如果不是專做動畫的人，在使用vue transition時只要把握，transtion tag要用哪個
   - type
   - mode
@@ -46,6 +52,7 @@
   - transition tag裡面是單一element，還是多個element
   - transition tag+transition-group tag的九種class
   - 八種JS hooks
+
 就可以完成大部分的事情了!
 
 ***
