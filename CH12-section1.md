@@ -1,5 +1,6 @@
 ## Objective
 - vue-resource是vue提供用來做http request和response的插件，其使用的方法有XMLHttpRequest、JSONP
+- 使用Vue.use(VueResource)將vue-resource import進vue instance
 - 如果chrome console顯示error message為Access-Control-Allow-Origin，表示client端欲進行cross-origin resource sharing，但是server端並未開放。解決error的方法就是令server端開放cross-origin resource sharing
 - vue-resource的global config可以設定vue-resource的default值
 - Vue.http.interceptors.push((req, next)=>{...})可以在request送達server前，預先攔截request，對request做修改後再送出
