@@ -1,9 +1,9 @@
 ## Objective:
 - 如果要在parent component的chlid component template插入html tag，必需在child component寫入slot tag
 - 透過slot傳遞進child的data、html tag都是在parent進行compile，但是其style必需在child進行設計，這點比較需要注意
-- 如果要讓傳遞進child的html放進不同的slot，則要為slot命名，方法是<slot name=""></slot>
-- <slot name=""></slot>裡面可以放置default data，如果parent沒有傳data進child，default data就會生效
-- 動態綁定component可以用<component :is="[component]"></component>將component綁到is attribute動態生成
+- 如果要讓傳遞進child的html放進不同的slot，則要為slot命名，方法是`<slot name=""></slot>`
+- `<slot name=""></slot>`裡面可以放置default data，如果parent沒有傳data進child，default data就會生效
+- 動態綁定component可以用`<component :is="[component]"></component>`將component綁到is attribute動態生成
 - dynamic component每次生成都會重新create，若是維持不重新create需要使用keep-alive tag。keep-alive的include和exclude attribute可以決定哪些component會被保存和銷毀
 - activated和deactivated是keep-alive的component多出的lifecycle，分別代表component的啟動、關閉
 
