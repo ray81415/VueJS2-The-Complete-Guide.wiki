@@ -3,7 +3,7 @@
 - vue component的data的return value如果是同一個object會有data sharing的情況產生。若某一data改變會影響到其他data。
 - component有分local和global(代表任意vue instance都能使用)。使用Vue.component()產生的component是global，寫在vue instance裡面的component是local。
 - 使用.vue file開發vue可以將vue component分離成一個個file，然後依據需求import相對應的component。
-- <style scoped></style>的scoped可將css限制在該component
+- `<style scoped></style>`的scoped可將css限制在該component
 
 ***
 ## Reflective
