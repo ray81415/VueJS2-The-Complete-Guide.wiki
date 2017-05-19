@@ -30,6 +30,10 @@
 - Lazy Loading Route非常適合用在大型app，它不會一次load所有的component，它只會load當前route所需的component。簡單來說就是不寫import，改寫webpack提供的語法來import component
 
 ***
+## Reflective
+我覺得vue-router學習上最大的痛點是，設定比較繁複，有很多API需要熟悉。雖然概念簡單，但都不是一下子就能掌握。例如，routes的設定，this.$route的運用，scrollBehavior搭配hash的操作。除了設定繁雜之外，其餘都很簡單^^
+
+***
 ## Interpretive
 我在vue-router最大的領悟是，vue-router主要是靠`<router-view></router-view>`，`<router-link></router-link>`，Navigation Guards所組成。換句話說，只要把這三樣東西掌握好，應該可以對vue-router有一定程度的熟悉。
 
@@ -39,4 +43,4 @@
 
 ***
 ## Decision
-
+vue-router的重點在router-view、router-link、navigation guards的設定，學好這三樣的操作就OK啦~XD
