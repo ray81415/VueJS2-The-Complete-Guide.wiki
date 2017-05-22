@@ -29,6 +29,8 @@
   - [CH12-section1](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH12-section1)
 - CH13-Routing in a VueJS Application
   - [CH13-section1](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH13-section1)
+- CH14-Better State Management with Vuex
+  - [CH14-section1](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/CH14-section1)
 - Project
   - [Project1-The Monster Slayer](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/Project1-The-Monster-Slayer)
   - [Project2-Wonderful Quotes](https://github.com/ray81415/VueJS2-The-Complete-Guide/wiki/Project2-Wonderful-Quotes)
